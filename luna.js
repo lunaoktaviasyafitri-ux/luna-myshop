@@ -1,9 +1,9 @@
 const products = [
-    {id:1,name:"samasung galaxy a21s",price:2900000,image:"picture.jpg"},
-     {id:1,name:"samasung galaxy a21s",price:2900000,image:"picture2.jpg"},
-      {id:1,name:"samasung galaxy a21s",price:2900000,image:"picture3.jpg"},
-       {id:1,name:"samasung galaxy a21s",price:2900000,image:"picture4.jpg"},
-        {id:1,name:"samasung galaxy a21s",price:2900000,image:"picture5.jpg"},
+    {id:1,name:"samasung galaxy a21s",price:2900000,image:"gambar1.jpg"},
+     {id:1,name:"mechanical keyboard RGB",price:2900000,image:"gambar2.jpg"},
+      {id:1,name:"Gimbal stabilizer",price:2900000,image:"gambar3.jpg"},
+       {id:1,name:"wireles mouse",price:2900000,image:"gambar4.jpg"},
+        {id:1,name:"earbuds TWS",price:2900000,image:"gambar5.jpg"},
 ];
 
 let cart =[];
@@ -45,4 +45,5 @@ document.getElementById("checkoutBtn").addEventListener("click",()=>{
     });
 
     render(products.filter(p=>p.best),"bestseller");
-    render(products,"products");
+    render(products,"products")
+    ;
